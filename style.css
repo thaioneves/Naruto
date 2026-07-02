@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #ffedac;
+    color: #0b0829;
+}
+nav{
+    background-color: #ef8f00;
+    padding: 15px 20px;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+}
+.links a{
+    color: white;
+    text-decoration:none;
+    margin-left: 20px;
+}
+h1{
+    text-align: center;
+    font-family: Cambria;
+    color: #0b0829;
+
+}
+h2{
+    text-align: center;
+    font-family: Cambria;
+    color: #0b0829;
+}
+h3{
+    text-align: center;
+    font-family: Cambria;
+    color: #0b0829;
+}
+p{
+    text-align: center;
+    font-family: Cambria;
+    color: #0b0829;
+}
